@@ -134,9 +134,8 @@ Newsweek,
 www.newsweek.com/ai-can-tell-if-youre-
 gay - artificial - intelligence - predicts -
 sexuality-one-photo-661643. 431
-Draft: please send errata to udlbookmail@gmail.com.
 Aiken, M., & Park, M. (2010).
-The eﬀicacy
+The efficacy
 of round-trip translation for MT evaluation.
 Translation Journal, 14(1). 160
 Ainslie, J., Ontañón, S., Alberti, C., Cvicek, V.,
@@ -254,7 +253,6 @@ Arora, R., Basu, A., Mianjy, P., & Mukherjee, A.
 (2016).
 Understanding deep neural networks
 with rectified linear units. arXiv:1611.01491.
-This work is subject to a Creative Commons CC-BY-NC-ND license. (C) MIT Press.
 Arora, S., Ge, R., Liang, Y., Ma, T., & Zhang,
 Y. (2017). Generalization and equilibrium in
 generative adversarial nets (GANs). Interna-
@@ -338,7 +336,7 @@ I.,
 Voynov,
 A.,
 Khrulkov, V., & Babenko, A. (2022). Label-
-eﬀicient semantic segmentation with diffusion
+efficient semantic segmentation with diffusion
 models. International Conference on Learning
 Representations. 370
 Barber, D., & Bishop, C. (1997). Ensemble learn-
@@ -370,7 +368,6 @@ Bartlett, P. L., Harvey, N., Liaw, C., & Mehrabian,
 A. (2019).
 Nearly-tight VC-dimension and
 pseudodimension bounds for piecewise linear
-Draft: please send errata to udlbookmail@gmail.com.
 neural networks. Journal of Machine Learn-
 ing Research, 20(1), 2285–2301. 134
 Barto, A. G. (2013). Intrinsic motivation and re-
@@ -481,7 +478,6 @@ Birhane, A., Isaac, W., Prabhakaran, V., Diaz,
 M., Elish, M. C., Gabriel, I., & Mohamed, S.
 (2022a). Power to the people? Opportunities
 and challenges for participatory AI. Equity and
-This work is subject to a Creative Commons CC-BY-NC-ND license. (C) MIT Press.
 Access in Algorithms, Mechanisms, and Opti-
 mization. 434
 Birhane, A., Kalluri, P., Card, D., Agnew, W.,
@@ -564,7 +560,7 @@ Machireddy, A., Gray, J., Chang, Y. H., &
 Song,
 X.
 (2021).
-Eﬀicient
+Efficient
 self-ensemble
 framework
 for
@@ -612,7 +608,6 @@ The MIT Press. 434
 Broussard, M. (2023). More than a Glitch: Con-
 fronting Race, Gender, and Ability Bias in
 Tech. The MIT Press. 434
-Draft: please send errata to udlbookmail@gmail.com.
 Brown, T., Mann, B., Ryder, N., Subbiah, M.,
 Kaplan, J. D., Dhariwal, P., Neelakantan, A.,
 Shyam, P., Sastry, G., Askell, A., et al. (2020).
@@ -622,7 +617,7 @@ ral Information Processing Systems, 33, 1877–
 Brügger, R., Baumgartner, C. F., & Konukoglu,
 E. (2019).
 A partially reversible U-Net for
-memory-eﬀicient volumetric image segmenta-
+memory-efficient volumetric image segmenta-
 tion. International Conference on Medical Im-
 age Computing and Computer-Assisted Inter-
 vention, 429–437. 323
@@ -741,7 +736,6 @@ ternational Conference on Learning Represen-
 tations. 324
 Chang, B., Meng, L., Haber, E., Ruthotto, L.,
 Begert, D., & Holtham, E. (2018). Reversible
-This work is subject to a Creative Commons CC-BY-NC-ND license. (C) MIT Press.
 architectures for arbitrarily deep residual neu-
 ral networks. AAAI Conference on Artificial
 Intelligence, 2811–2818. 324
@@ -863,7 +857,6 @@ Chiang, W.-L., Liu, X., Si, S., Li, Y., Bengio, S.,
 & Hsieh, C.-J. (2019).
 Cluster-GCN: An ef-
 ficient algorithm for training deep and large
-Draft: please send errata to udlbookmail@gmail.com.
 graph convolutional networks. ACM SIGKDD
 International Conference on Knowledge Dis-
 covery & Data Mining, 257–266. 263, 264, 265
@@ -1006,7 +999,6 @@ S. (2015).
 Fast and accurate deep network
 learning by exponential linear units (ELUs).
 arXiv:1511.07289. 38
-This work is subject to a Creative Commons CC-BY-NC-ND license. (C) MIT Press.
 Cohen, J. M., Kaur, S., Li, Y., Kolter, J. Z., & Tal-
 walkar, A. (2021). Gradient descent on neural
 networks typically occurs at the edge of sta-
@@ -1145,7 +1137,6 @@ Dar, Y., Muthukumar, V., & Baraniuk, R. G.
 (2021). A farewell to the bias-variance trade-
 off? An overview of the theory of overparam-
 eterized machine learning. arXiv:2109.02355.
-Draft: please send errata to udlbookmail@gmail.com.
 Das,
 H.
 P.,
@@ -1281,7 +1272,6 @@ https://people.cs.umass.edu/~domke/. 116
 Donahue, C., Lipton, Z. C., Balsubramani, A., &
 McAuley, J. (2018a). Semantically decompos-
 ing the latent spaces of generative adversarial
-This work is subject to a Creative Commons CC-BY-NC-ND license. (C) MIT Press.
 networks. International Conference on Learn-
 ing Representations. 302
 Donahue,
@@ -1334,7 +1324,7 @@ tional Conference on Machine Learning, 1308–
 1317. 409, 410
 Du, N., Huang, Y., Dai, A. M., Tong, S., Lep-
 ikhin, D., Xu, Y., Krikun, M., Zhou, Y., Yu,
-A. W., Firat, O., et al. (2022). GLaM: Eﬀi-
+A. W., Firat, O., et al. (2022). GLaM: Effi-
 cient scaling of language models with mixture-
 of-experts. International Conference on Ma-
 chine Learning, 5547–5569. 234
@@ -1430,7 +1420,6 @@ K. (2018).
 Sigmoid-weighted linear units for neural net-
 work function approximation in reinforcement
 learning. Neural Networks, 107, 3–11. 38
-Draft: please send errata to udlbookmail@gmail.com.
 Erasmus, A., Brunet, T. D. P., & Fisher, E. (2021).
 What is interpretability? Philosophy & Tech-
 nology, 34, 833–862. 426
@@ -1502,7 +1491,7 @@ Jäckel, Z., Seiwald, K., et al. (2019). U-Net:
 Deep learning for cell counting, detection, and
 morphometry. Nature Methods, 16(1), 67–70.
 Falkner, S., Klein, A., & Hutter, F. (2018). BOHB:
-Robust and eﬀicient hyperparameter optimiza-
+Robust and efficient hyperparameter optimiza-
 tion at scale. International Conference on Ma-
 chine Learning, 1437–1446. 136
 Fallah, N., Gu, H., Mohammad, K., Seyyedsalehi,
@@ -1542,7 +1531,6 @@ ways have Nash equilibria? International Con-
 ference on Machine Learning, 3029–3039. 300
 Fawzi, A., Balog, M., Huang, A., Hubert, T.,
 Romera-Paredes, B., Barekatain, M., Novikov,
-This work is subject to a Creative Commons CC-BY-NC-ND license. (C) MIT Press.
 A., R Ruiz, F. J., Schrittwieser, J., Swirszcz,
 G., et al. (2022).
 Discovering faster matrix
@@ -1688,7 +1676,6 @@ ence and Cybernetics, 5(4), 322–333. 37
 Fukushima, K., & Miyake, S. (1982).
 Neocogni-
 tron: A self-organizing neural network model
-Draft: please send errata to udlbookmail@gmail.com.
 for a mechanism of visual pattern recognition.
 Competition and Cooperation in Neural Nets,
 267–285. 180
@@ -1796,7 +1783,7 @@ rate object detection and semantic segmenta-
 tion. IEEE Computer Vision & Pattern Recog-
 nition, 580–587. 183
 Glorot, X., & Bengio, Y. (2010). Understanding
-the diﬀiculty of training deep feedforward neu-
+the difficulty of training deep feedforward neu-
 ral networks. International Conference on Ar-
 tificial Intelligence and Statistics, 9, 249–256.
 113, 183
@@ -1816,7 +1803,6 @@ R. B. (2017). The reversible residual network:
 Backpropagation without storing activations.
 Neural Information Processing Systems, 30,
 2214–2224. 114, 323, 324
-This work is subject to a Creative Commons CC-BY-NC-ND license. (C) MIT Press.
 Gómez-Bombarelli, R., Wei, J. N., Duvenaud, D.,
 Hernández-Lobato, J. M., Sánchez-Lengeling,
 B., Sheberla, D., Aguilera-Iparraguirre, J.,
@@ -1948,7 +1934,6 @@ semantic
 segmenta-
 tion. IEEE/CVF Computer Vision & Pattern
 Recognition, 12094–12103. 238
-Draft: please send errata to udlbookmail@gmail.com.
 Guan,
 S.,
 Tai,
@@ -2031,7 +2016,7 @@ works with pruning, trained quantization and
 Huffman coding. International Conference on
 Learning Representations. 416
 Han, S., Pool, J., Tran, J., & Dally, W. (2015).
-Learning both weights and connections for eﬀi-
+Learning both weights and connections for effi-
 cient neural network. Neural Information Pro-
 cessing Systems, vol. 28, 1135–1143. 416
 Hannun, A. Y., Case, C., Casper, J., Catan-
@@ -2060,7 +2045,7 @@ bach, C., & Wood, F. (2022). Flexible diffusion
 modeling of long videos. Neural Information
 Processing Systems, 35. 370
 Hasanzadeh, A., Hajiramezanali, E., Boluki, S.,
-Zhou, M., Duﬀield, N., Narayanan, K., & Qian,
+Zhou, M., Duffield, N., Narayanan, K., & Qian,
 X. (2020).
 Bayesian graph neural networks
 with adaptive connection sampling. Interna-
@@ -2086,7 +2071,6 @@ mation Processing Systems, 32, 1143–1152. 92,
 411, 412
 He, J., Neubig, G., & Berg-Kirkpatrick, T. (2018).
 Unsupervised learning of syntactic structure
-This work is subject to a Creative Commons CC-BY-NC-ND license. (C) MIT Press.
 with invertible neural projections. ACL Em-
 pirical Methods in Natural Language Process-
 ing, 1292–1302. 323
@@ -2230,7 +2214,6 @@ Srivastava,
 N.,
 Krizhevsky,
 A., Sutskever, I., & Salakhutdinov, R. R.
-Draft: please send errata to udlbookmail@gmail.com.
 (2012b).
 Improving neural networks by pre-
 venting co-adaptation of feature detectors.
@@ -2350,7 +2333,7 @@ MobileNetV3. IEEE/CVF International Con-
 ference on Computer Vision, 1314–1324. 38
 Howard, A. G., Zhu, M., Chen, B., Kalenichenko,
 D., Wang, W., Weyand, T., Andreetto, M., &
-Adam, H. (2017). MobileN ets: Eﬀicient con-
+Adam, H. (2017). MobileN ets: Efficient con-
 volutional neural networks for mobile vision
 applications. arXiv:1704.04861. 181
 Howard, R. A. (1960). Dynamic programming and
@@ -2366,7 +2349,6 @@ ing latent representations for speech genera-
 tion and transformation.
 INTERSPEECH,
 1273–1277. 344
-This work is subject to a Creative Commons CC-BY-NC-ND license. (C) MIT Press.
 Hu, H., Gu, J., Zhang, Z., Dai, J., & Wei, Y.
 (2018a).
 Relation networks for object detec-
@@ -2435,7 +2417,7 @@ Conference on Machine Learning, 4475–4483.
 114, 237, 238
 Huang, Y., Cheng, Y., Bapna, A., Firat, O., Chen,
 D., Chen, M., Lee, H., Ngiam, J., Le, Q. V.,
-Wu, Y., et al. (2019). GPipe: Eﬀicient train-
+Wu, Y., et al. (2019). GPipe: Efficient train-
 ing of giant neural networks using pipeline par-
 allelism. Neural Information Processing Sys-
 tems, 32, 103–112. 114
@@ -2506,7 +2488,6 @@ arXiv:1801.02929. 159
 Inoue, T., Choudhury, S., De Magistris, G., & Das-
 gupta, S. (2018). Transfer learning from syn-
 thetic to real images using variational autoen-
-Draft: please send errata to udlbookmail@gmail.com.
 coders for precise position detection. IEEE In-
 ternational Conference on Image Processing,
 2725–2729. 345
@@ -2625,7 +2606,6 @@ Jolicoeur-Martineau, A. (2019).
 The relativistic
 discriminator:
 A key element missing from
-This work is subject to a Creative Commons CC-BY-NC-ND license. (C) MIT Press.
 standard GAN. International Conference on
 Learning Representations. 300
 Jurafsky, D., & Martin, J. H. (2000). Speech and
@@ -2772,7 +2752,6 @@ J.-J.,
 J. (2021).
 Quality-
 agnostic image recognition via invertible de-
-Draft: please send errata to udlbookmail@gmail.com.
 coder. IEEE/CVF Computer Vision & Pat-
 tern Recognition, 12257–12266. 323
 Kim, S., Lee, S.-g., Song, J., Kim, J., & Yoon, S.
@@ -2831,7 +2810,7 @@ Medicine and Biology Society, vol. 37, 2608–
 2611. 182
 Kitaev, N., Kaiser, Ł., & Levskaya, A. (2020).
 Reformer:
-The eﬀicient transformer.
+The efficient transformer.
 Inter-
 national Conference on Learning Representa-
 tions. 237
@@ -2891,7 +2870,6 @@ gorithms. Neural Information Processing Sys-
 tems, 12, 1008–1014. 398
 Kong, Z., Ping, W., Huang, J., Zhao, K., & Catan-
 zaro, B. (2021). DiffWave: A versatile diffusion
-This work is subject to a Creative Commons CC-BY-NC-ND license. (C) MIT Press.
 model for audio synthesis. International Con-
 ference on Learning Representations. 370
 Kool, W., van Hoof, H., & Welling, M. (2019). At-
@@ -3030,7 +3008,6 @@ of the AI commons. Synthese, 200(289). 421
 Laffont, J.-J., & Martimort, D. (2002). The The-
 ory of Incentives: The Principal-Agent Model.
 Princeton University Press. 422
-Draft: please send errata to udlbookmail@gmail.com.
 Lakshminarayanan, B., Pritzel, A., & Blundell, C.
 (2017). Simple and scalable predictive uncer-
 tainty estimation using deep ensembles. Neu-
@@ -3096,7 +3073,7 @@ Optimal brain damage.
 Neural Information
 Processing Systems, vol. 3, 598–605. 415
 LeCun, Y. A., Bottou, L., Orr, G. B., & Müller,
-K.-R. (2012). Eﬀicient backprop. Neural Net-
+K.-R. (2012). Efficient backprop. Neural Net-
 works: Tricks of the trade, 9–48. Springer. 113,
 Ledig,
 C.,
@@ -3166,10 +3143,9 @@ Li, G., Xiong, C., Thabet, A., & Ghanem, B.
 (2020a).
 DeeperGCN: All you need to train
 deeper GCNs. arXiv:2006.07739. 266
-This work is subject to a Creative Commons CC-BY-NC-ND license. (C) MIT Press.
 Li, H., Kadav, A., Durdanovic, I., Samet, H., &
 Graf, H. P. (2017a).
-Pruning filters for eﬀi-
+Pruning filters for effi-
 cient ConvNets. International Conference on
 Learning Representations. 416
 Li, H., Xu, Z., Taylor, G., Studer, C., & Goldstein,
@@ -3287,7 +3263,6 @@ mation Processing Systems, 34, 16331–16345.
 Lipman, Y., Chen, R. T., Ben-Hamu, H., Nickel,
 M., & Le, M. (2022). Flow matching for gen-
 erative modeling. arXiv:2210.02747. 370
-Draft: please send errata to udlbookmail@gmail.com.
 Lipton, Z. C., & Tripathi, S. (2017). Precise re-
 covery of latent vectors from generative adver-
 sarial networks. International Conference on
@@ -3313,7 +3288,7 @@ the adaptive learning rate and beyond. Inter-
 national Conference on Learning Representa-
 tions. 93
 Liu, L., Liu, X., Gao, J., Chen, W., & Han, J.
-(2020). Understanding the diﬀiculty of training
+(2020). Understanding the difficulty of training
 transformers.
 Empirical Methods in Natural
 Language Processing, 5747–5763. 237, 238
@@ -3378,7 +3353,7 @@ T. (2019c). Rethinking the value of network
 pruning. International Conference on Learn-
 ing Representations. 235
 Livni, R., Shalev-Shwartz, S., & Shamir, O. (2014).
-On the computational eﬀiciency of training
+On the computational efficiency of training
 neural networks. Neural Information Process-
 ing Systems, 27, 855–863. 406
 Locatello, F., Weissenborn, D., Unterthiner, T.,
@@ -3420,7 +3395,6 @@ VilBERT: Pretraining task-agnostic visiolin-
 guistic representations for vision-and-language
 tasks. Neural Information Processing Systems,
 32, 13–23. 238
-This work is subject to a Creative Commons CC-BY-NC-ND license. (C) MIT Press.
 Lu,
 S.-P.,
 Wang,
@@ -3575,7 +3549,6 @@ Abe, M. (2019).
 GraphNVP: An invertible
 flow model for generating molecular graphs.
 arXiv:1905.11600. 323
-Draft: please send errata to udlbookmail@gmail.com.
 Mahendran, A., & Vedaldi, A. (2015). Understand-
 ing deep image representations by inverting
 them.
@@ -3701,7 +3674,6 @@ and editing with stochastic differential equa-
 tions.
 International Conference on Learning
 Representations. 370
-This work is subject to a Creative Commons CC-BY-NC-ND license. (C) MIT Press.
 Menon, S., Damian, A., Hu, S., Ravi, N., & Rudin,
 C. (2020). PULSE: self-supervised photo up-
 sampling via latent space exploration of gener-
@@ -3829,7 +3801,6 @@ regions of deep neural networks. 52, 53
 Montúfar, G. F., Pascanu, R., Cho, K., & Bengio,
 Y. (2014).
 On the number of linear regions
-Draft: please send errata to udlbookmail@gmail.com.
 of deep neural networks. Neural Information
 Processing Systems, 27, 2924–2932. 52, 53
 Moor, J. (2006). The nature, importance, and dif-
@@ -3915,7 +3886,7 @@ bust de-anonymization of large sparse datasets.
 IEEE Symposium on Security and Privacy,
 111–125. 429
 Narayanan, D., Phanishayee, A., Shi, K., Chen,
-X., & Zaharia, M. (2021a). Memory-eﬀicient
+X., & Zaharia, M. (2021a). Memory-efficient
 pipeline-parallel DNN training. International
 Conference on Machine Learning, 7937–7947.
 Narayanan, D., Shoeybi, M., Casper, J., LeGres-
@@ -3926,7 +3897,7 @@ Kashinkunti,
 P.,
 Bernauer,
 J.,
-Catanzaro, B., et al. (2021b). Eﬀicient large-
+Catanzaro, B., et al. (2021b). Efficient large-
 scale language model training on GPU clusters
 using Megatron-LM. International Conference
 for High Performance Computing, Network-
@@ -3970,7 +3941,6 @@ S.,
 Srebro,
 N. (2018).
 A PAC-Bayesian approach to
-This work is subject to a Creative Commons CC-BY-NC-ND license. (C) MIT Press.
 spectrally-normalized margin bounds for neu-
 ral networks.
 International Conference on
@@ -4043,7 +4013,7 @@ GAN: Training generative neural samplers us-
 ing variational divergence minimization. Neu-
 ral Information Processing Systems, 29, 271–
 279. 300
-Nye, M., & Saxe, A. (2018). Are eﬀicient deep rep-
+Nye, M., & Saxe, A. (2018). Are efficient deep rep-
 resentations learnable? International Confer-
 ence on Learning Representations (Workshop).
 O’Connor, C., & Bruner, J. (2019). Dynamics and
@@ -4089,7 +4059,6 @@ D. J., Mohamed, S., & Lakshminarayanan,
 B. (2021). Normalizing flows for probabilistic
 modeling and inference. Journal of Machine
 Learning Research, 22(57), 1–64. 322
-Draft: please send errata to udlbookmail@gmail.com.
 Papamakarios, G., Pavlakou, T., & Murray, I.
 (2017).
 Masked autoregressive flow for den-
@@ -4217,7 +4186,6 @@ Pham, T., Tran, T., Phung, D., & Venkatesh, S.
 (2017). Column networks for collective classi-
 fication. AAAI Conference on Artificial Intel-
 ligence, 2485–2491. 263
-This work is subject to a Creative Commons CC-BY-NC-ND license. (C) MIT Press.
 Phuong, M., & Hutter, M. (2022).
 Formal al-
 gorithms for transformers. Technical Report,
@@ -4344,7 +4312,6 @@ Liu, P. J., et al. (2020). Exploring the limits
 of transfer learning with a unified text-to-text
 transformer. Journal of Machine Learning Re-
 search, 21(140), 1–67. 236
-Draft: please send errata to udlbookmail@gmail.com.
 Raji, I. D., & Buolamwini, J. (2019). Actionable
 auditing: Investigating the impact of publicly
 naming biased performance results of commer-
@@ -4468,7 +4435,6 @@ arXiv:1909.13739. 325
 Rezende Jimenez, D., Eslami, S., Mohamed, S.,
 Battaglia, P., Jaderberg, M., & Heess, N.
 (2016). Unsupervised learning of 3D structure
-This work is subject to a Creative Commons CC-BY-NC-ND license. (C) MIT Press.
 from images.
 Neural Information Processing
 Systems, 29, 4997–5005. 345
@@ -4509,7 +4475,7 @@ GPT-3. The Gradient, Sept 25, 2020. https:
 //thegradient.pub/ai-democratization-in-
 the-era-of-gpt-3/. 431
 Riedmiller, M. (2005). Neural fitted Q iteration —
-first experiences with a data eﬀicient neural re-
+first experiences with a data efficient neural re-
 inforcement learning method. European Con-
 ference on Machine Learning, 317–328. 397
 Rippel,
@@ -4605,9 +4571,8 @@ Graph Representation Learning and Beyond
 Workshop, 7, 15. 263
 Roy, A., Saffar, M., Vaswani, A., & Grangier, D.
 (2021).
-Eﬀicient content-based sparse atten-
+Efficient content-based sparse atten-
 tion with routing transformers. Transactions
-Draft: please send errata to udlbookmail@gmail.com.
 of the Association for Computational Linguis-
 tics, 9, 53–68. 237
 Rozemberczki, B., Kiss, O., & Sarkar, R. (2020).
@@ -4731,7 +4696,6 @@ neural network overparameterization on gradi-
 ent confusion and stochastic gradient descent.
 International Conference on Machine Learn-
 ing, 8469–8479. 202
-This work is subject to a Creative Commons CC-BY-NC-ND license. (C) MIT Press.
 Santurkar, S., Tsipras, D., Ilyas, A., & Madry, A.
 (2018). How does batch normalization help op-
 timization?
@@ -4790,7 +4754,7 @@ Nature,
 588(7839), 604–609. 399
 Schroecker, Y., Vecerik, M., & Scholz, J. (2019).
 Generative predecessor models for sample-
-eﬀicient imitation learning. International Con-
+efficient imitation learning. International Con-
 ference on Learning Representations. 323
 Schuhmann, C., Vencu, R., Beaumont, R., Kacz-
 marczyk, R., Mullis, C., Katta, A., Coombes,
@@ -4862,7 +4826,6 @@ Machine Learning, 2217–2225. 38
 Sharif Razavian, A., Azizpour, H., Sullivan, J., &
 Carlsson, S. (2014). CNN features off-the-shelf:
 An astounding baseline for recognition. IEEE
-Draft: please send errata to udlbookmail@gmail.com.
 Conference on Computer Vision and Pattern
 Recognition Workshop, 806–813. 159
 Sharkey, A., & Sharkey, N. (2012).
@@ -4893,7 +4856,7 @@ Shi, W., Caballero, J., Huszár, F., Totz, J., Aitken,
 A. P., Bishop, R., Rueckert, D., & Wang,
 Z. (2016).
 Real-time single image and video
-super-resolution using an eﬀicient sub-pixel
+super-resolution using an efficient sub-pixel
 convolutional neural network.
 IEEE/CVF
 Computer
@@ -4958,7 +4921,7 @@ ples. Neural Information Processing Systems,
 33, 14638–14649. 300
 Sisson, M., Spindel, J., Scharre, P., & Kozyulin, V.
 (2020). The militarization of artificial intelli-
-gence. United Nations Oﬀice for Disarmament
+gence. United Nations Office for Disarmament
 Affairs. 428
 Sjöberg, J., & Ljung, L. (1995). Overtraining, reg-
 ularization and searching for a minimum, with
@@ -5007,7 +4970,6 @@ Smith, S. L., Kindermans, P., Ying, C., & Le, Q. V.
 the batch size.
 International Conference on
 Learning Representations. 92
-This work is subject to a Creative Commons CC-BY-NC-ND license. (C) MIT Press.
 Snoek, J., Larochelle, H., & Adams, R. P. (2012).
 Practical Bayesian optimization of machine
 learning algorithms. Neural Information Pro-
@@ -5144,7 +5106,6 @@ Recognition,
 Su, J., Lu, Y., Pan, S., Wen, B., & Liu, Y. (2021).
 Roformer: Enhanced transformer with rotary
 position embedding. arXiv:2104.09864. 236
-Draft: please send errata to udlbookmail@gmail.com.
 Su, W., Zhu, X., Cao, Y., Li, B., Lu, L., Wei, F.,
 & Dai, J. (2019b). VL-BERT: Pre-training of
 generic visual-linguistic representations. Inter-
@@ -5239,7 +5200,7 @@ cross-modality encoder representations from
 transformers.
 Empirical Methods in Natural
 Language Processing, 5099–5110. 238
-Tan, M., & Le, Q. (2019). EﬀicientNet: Rethink-
+Tan, M., & Le, Q. (2019). EfficientNet: Rethink-
 ing model scaling for convolutional neural net-
 works. International Conference on Machine
 Learning, 6105–6114. 406
@@ -5253,11 +5214,10 @@ D.-C. (2020). Sparse Sinkhorn attention. In-
 ternational Conference on Machine Learning,
 9438–9447. 237
 Tay, Y., Dehghani, M., Bahri, D., & Metzler, D.
-(2023). Eﬀicient transformers: A survey. ACM
+(2023). Efficient transformers: A survey. ACM
 Computing Surveys, 55(6), 109:1–109:28. 237
 Tegmark, M. (2018). Life 3.0: Being human in the
 age of artificial intelligence. Vintage. 14
-This work is subject to a Creative Commons CC-BY-NC-ND license. (C) MIT Press.
 Telgarsky, M. (2016).
 Benefits of depth in neu-
 ral networks. PMLR Conference on Learning
@@ -5339,7 +5299,7 @@ proving variational auto-encoders using House-
 holder flow. NIPS Workshop on Bayesian Deep
 Learning. 323
 Tompson, J., Goroshin, R., Jain, A., LeCun, Y.,
-& Bregler, C. (2015). Eﬀicient object localiza-
+& Bregler, C. (2015). Efficient object localiza-
 tion using convolutional networks. IEEE/CVF
 Computer Vision & Pattern Recognition, 648–
 656. 183
@@ -5352,7 +5312,7 @@ tions via multiplicative normalizing flows. Un-
 certainty in Artificial Intelligence, 422–432.
 Touvron, H., Cord, M., Douze, M., Massa, F.,
 Sablayrolles, A., & Jégou, H. (2021). Training
-data-eﬀicient image transformers & distillation
+data-efficient image transformers & distillation
 through attention.
 International Conference
 on Machine Learning, 10347–10357. 238
@@ -5388,7 +5348,6 @@ arXiv:1905.09883. 325
 Ulku, I., & Akagündüz, E. (2022).
 A survey on
 deep learning-based architectures for semantic
-Draft: please send errata to udlbookmail@gmail.com.
 segmentation on 2D images. Applied Artificial
 Intelligence, 36(1). 184
 Ulyanov, D., Vedaldi, A., & Lempitsky, V. (2016).
@@ -5522,7 +5481,6 @@ Veit, A., Wilber, M. J., & Belongie, S. (2016).
 Residual networks behave like ensembles of rel-
 atively shallow networks. Neural Information
 Processing Systems, 29, 550–558. 202, 418
-This work is subject to a Creative Commons CC-BY-NC-ND license. (C) MIT Press.
 Veličković, P. (2023).
 Everything is connected:
 Graph neural networks.
@@ -5668,7 +5626,6 @@ Pattern
 Recognition, 8798–8807. 301, 302
 Wang, W., Xie, E., Li, X., Fan, D.-P., Song,
 K., Liang, D., Lu, T., Luo, P., & Shao, L.
-Draft: please send errata to udlbookmail@gmail.com.
 (2021).
 Pyramid vision transformer: A ver-
 satile backbone for dense prediction without
@@ -5724,7 +5681,7 @@ Conference on Acoustics, Speech and Signal
 Processing, 6874–6878. 234
 Wang, Z., Bapst, V., Heess, N., Mnih, V., Munos,
 R., Kavukcuoglu, K., & de Freitas, N. (2017).
-Sample eﬀicient actor-critic with experience re-
+Sample efficient actor-critic with experience re-
 play.
 International Conference on Learning
 Representations. 399
@@ -5758,7 +5715,7 @@ augmentation techniques for boosting perfor-
 mance on text classification tasks. ACL Em-
 pirical Methods in Natural Language Process-
 ing, 6382–6388. 160
-Weidinger, L., Uesato, J., Rauh, M., Griﬀin, C.,
+Weidinger, L., Uesato, J., Rauh, M., Griffin, C.,
 Huang, P.-S., Mellor, J., Glaese, A., Cheng,
 M., Balle, B., Kasirzadeh, A., Biles, C., Brown,
 S., Kenton, Z., Hawkins, W., Stepleton, T.,
@@ -5808,7 +5765,6 @@ Whitney, H. (1932).
 Congruent graphs and the
 connectivity of graphs. Hassler Whitney Col-
 lected Papers, 61–79. 264
-This work is subject to a Creative Commons CC-BY-NC-ND license. (C) MIT Press.
 Wightman, R., Touvron, H., & Jégou, H. (2021).
 ResNet strikes back:
 An improved training
@@ -5948,7 +5904,6 @@ Recognition,
 12863–12872. 301
 Wu, Z., Nagarajan, T., Kumar, A., Rennie, S.,
 Davis, L. S., Grauman, K., & Feris, R. (2018b).
-Draft: please send errata to udlbookmail@gmail.com.
 BlockDrop: Dynamic inference paths in resid-
 ual networks. IEEE/CVF Computer Vision &
 Pattern Recognition, 8817–8826. 203
@@ -6001,7 +5956,7 @@ on Learning Representations. 371
 Xie, E., Wang, W., Yu, Z., Anandkumar, A., Al-
 varez, J. M., & Luo, P. (2021).
 SegFormer:
-Simple and eﬀicient design for semantic seg-
+Simple and efficient design for semantic seg-
 mentation with transformers. Neural Informa-
 tion Processing Systems, 34, 12077–12090. 238
 Xie, L., Wang, J., Wei, Z., Wang, M., & Tian, Q.
@@ -6087,7 +6042,6 @@ Huang, C., Cheung, J. C. K., Prince, S. J. D.,
 formers on small datasets. Meeting of the As-
 sociation for Computational Linguistics. 114,
 234, 238
-This work is subject to a Creative Commons CC-BY-NC-ND license. (C) MIT Press.
 Yamada, Y., Iwamura, M., Akiba, T., & Kise,
 K. (2019). Shakedrop regularization for deep
 residual learning.
@@ -6214,7 +6168,6 @@ Zaheer, M., Kottur, S., Ravanbakhsh, S., Poc-
 zos, B., Salakhutdinov, R. R., & Smola, A. J.
 (2017). Deep sets. Neural Information Pro-
 cessing Systems, 30, 3391–3401. 264
-Draft: please send errata to udlbookmail@gmail.com.
 Zaheer, M., Reddi, S., Sachan, D., Kale, S., & Ku-
 mar, S. (2018). Adaptive methods for noncon-
 vex optimization. Neural Information Process-
@@ -6269,7 +6222,7 @@ ZipNet-GAN:
 Inferring
 fine-grained
 mobile
-traﬀic patterns via a generative adversarial
+traffic patterns via a generative adversarial
 neural network. International Conference on
 emerging Networking EXperiments and Tech-
 nologies, 363–375. 300
@@ -6360,7 +6313,6 @@ tems, 34, 16280–16291. 372
 Zhang, R. (2019). Making convolutional networks
 shift-invariant again. International Conference
 on Machine Learning, 7324–7334. 182, 183
-This work is subject to a Creative Commons CC-BY-NC-ND license. (C) MIT Press.
 Zhang, R., Isola, P., & Efros, A. A. (2016b). Col-
 orful image colorization. European Conference
 on Computer Vision, 649–666. 159
@@ -6382,7 +6334,7 @@ Li,
 Z.
 (2021b).
 iVPF: Numerical invertible volume
-preserving flow for eﬀicient lossless compres-
+preserving flow for efficient lossless compres-
 sion. IEEE/CVF Computer Vision & Pattern
 Recognition, 620–629. 323
 Zhang,
@@ -6500,7 +6452,7 @@ Workshop, 3–11. 205
 Zhu, C., Ni, R., Xu, Z., Kong, K., Huang, W. R.,
 & Goldstein, T. (2021).
 GradInit: Learning
-to initialize neural networks for stable and eﬀi-
+to initialize neural networks for stable and effi-
 cient training. Neural Information Processing
 Systems, 34, 16410–16422. 113
 Zhu, J., Krähenbühl, P., Shechtman, E., & Efros,
@@ -6512,7 +6464,6 @@ In-domain GAN inversion for real image edit-
 ing.
 European Conference on Computer Vi-
 sion, 592–608. 302
-Draft: please send errata to udlbookmail@gmail.com.
 Zhu, J.-Y., Park, T., Isola, P., & Efros, A. A.
 (2017).
 Unpaired image-to-image transla-
@@ -6556,4 +6507,3 @@ the Royal Statistical Society: Series B, 67(2),
 Zou, Z., Chen, K., Shi, Z., Guo, Y., & Ye, J. (2023).
 Object detection in 20 years: A survey. Pro-
 ceedings of the IEEE. 184
-This work is subject to a Creative Commons CC-BY-NC-ND license. (C) MIT Press.

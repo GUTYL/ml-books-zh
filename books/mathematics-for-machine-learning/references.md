@@ -1,10 +1,10 @@
 # References
 
-Abel, Niels H. 1826. D´emonstration de l’Impossibilit´e de la R´esolution Alg´ebrique des
-´Equations G´en´erales qui Passent le Quatri`eme Degr´e. Grøndahl and Søn.
+Abel, Niels H. 1826. Démonstration de l’Impossibilité de la Résolution Algébrique des
+Équations Générales qui Passent le Quatrième Degré. Grøndahl and Søn.
 Adhikari, Ani, and DeNero, John. 2018. Computational and Inferential Thinking: The
 Foundations of Data Science. Gitbooks.
-Agarwal, Arvind, and Daum´e III, Hal. 2010. A Geometric View of Conjugate Priors.
+Agarwal, Arvind, and Daumé III, Hal. 2010. A Geometric View of Conjugate Priors.
 Machine Learning, 81(1), 99–113.
 Agresti, A. 2002. Categorical Data Analysis. Wiley.
 Akaike, Hirotugu. 1974.
@@ -20,7 +20,7 @@ Theorems. In: Proceedings of the International Conference on Machine Learning.
 Aronszajn, Nachman. 1950. Theory of Reproducing Kernels. Transactions of the Amer-
 ican Mathematical Society, 68, 337–404.
 Axler, Sheldon. 2015. Linear Algebra Done Right. Springer.
-Bakir, G¨okhan, Hofmann, Thomas, Sch¨olkopf, Bernhard, Smola, Alexander J., Taskar,
+Bakir, Gökhan, Hofmann, Thomas, Schölkopf, Bernhard, Smola, Alexander J., Taskar,
 Ben, and Vishwanathan, S. V. N. (eds). 2007. Predicting Structured Data. MIT Press.
 Barber, David. 2012. Bayesian Reasoning and Machine Learning. Cambridge University
 Press.
@@ -39,13 +39,9 @@ Learning and New Strategies for Very Large Datasets. Proceedings of the National
 Academy of Sciences, 0810600105.
 Belkin, Mikhail, and Niyogi, Partha. 2003. Laplacian Eigenmaps for Dimensionality
 Reduction and Data Representation. Neural Computation, 15(6), 1373–1396.
-Ben-Hur, Asa, Ong, Cheng Soon, Sonnenburg, S¨oren, Sch¨olkopf, Bernhard, and R¨atsch,
+Ben-Hur, Asa, Ong, Cheng Soon, Sonnenburg, Sören, Schölkopf, Bernhard, and Rätsch,
 Gunnar. 2008. Support Vector Machines and Kernels for Computational Biology.
 PLoS Computational Biology, 4(10), e1000173.
-This material is published by Cambridge University Press as Mathematics for Machine Learning by
-Marc Peter Deisenroth, A. Aldo Faisal, and Cheng Soon Ong (2020). This version is free to view
-and download for personal use only. Not for re-distribution, re-sale, or use in derivative works.
-©by M. P. Deisenroth, A. A. Faisal, and C. S. Ong, 2024. https://mml-book.com.
 Bennett, Kristin P., and Bredensteiner, Erin J. 2000a. Duality and Geometry in SVM
 Classifiers. In: Proceedings of the International Conference on Machine Learning.
 Bennett, Kristin P., and Bredensteiner, Erin J. 2000b. Geometry in Learning. Pages
@@ -73,14 +69,14 @@ Review for Statisticians. Journal of the American Statistical Association, 112(5
 859–877.
 Blum, Arvim, and Hardt, Moritz. 2015. The Ladder: A Reliable Leaderboard for Ma-
 chine Learning Competitions. In: International Conference on Machine Learning.
-Bonnans, J. Fr´ed´eric, Gilbert, J. Charles, Lemar´echal, Claude, and Sagastiz´abal, Clau-
+Bonnans, J. Frédéric, Gilbert, J. Charles, Lemaréchal, Claude, and Sagastizábal, Clau-
 dia A. 2006. Numerical Optimization: Theoretical and Practical Aspects. Springer.
 Borwein, Jonathan M., and Lewis, Adrian S. 2006.
 Convex Analysis and Nonlinear
 Optimization. 2nd edn. Canadian Mathematical Society.
-Bottou, L´eon. 1998. Online Algorithms and Stochastic Approximations. Pages 9–42
+Bottou, Léon. 1998. Online Algorithms and Stochastic Approximations. Pages 9–42
 of: Online Learning and Neural Networks. Cambridge University Press.
-Bottou, L´eon, Curtis, Frank E., and Nocedal, Jorge. 2018. Optimization Methods for
+Bottou, Léon, Curtis, Frank E., and Nocedal, Jorge. 2018. Optimization Methods for
 Large-Scale Machine Learning. SIAM Review, 60(2), 223–311.
 Boucheron, Stephane, Lugosi, Gabor, and Massart, Pascal. 2013.
 Concentration In-
@@ -101,9 +97,9 @@ plications in Statistical Decision Theory. Institute of Mathematical Statistics.
 Bryson, Arthur E. 1961. A Gradient Method for Optimizing Multi-Stage Allocation
 Processes. In: Proceedings of the Harvard University Symposium on Digital Computers
 and Their Applications.
-Bubeck, S´ebastien. 2015. Convex Optimization: Algorithms and Complexity. Founda-
+Bubeck, Sébastien. 2015. Convex Optimization: Algorithms and Complexity. Founda-
 tions and Trends in Machine Learning, 8(3-4), 231–357.
-B¨uhlmann, Peter, and Van De Geer, Sara. 2011. Statistics for High-Dimensional Data.
+Bühlmann, Peter, and Van De Geer, Sara. 2011. Statistics for High-Dimensional Data.
 Springer.
 Burges, Christopher. 2010. Dimension Reduction: A Guided Tour. Foundations and
 Trends in Machine Learning, 2(4), 275–365.
@@ -149,7 +145,7 @@ Hessian Eigenmaps: Locally Linear
 Embedding Techniques for High-Dimensional Data.
 Proceedings of the National
 Academy of Sciences, 100(10), 5591–5596.
-Dost´al, Zden˘ek. 2009. Optimal Quadratic Programming Algorithms: With Applications
+Dostál, Zden˘ek. 2009. Optimal Quadratic Programming Algorithms: With Applications
 to Variational Inequalities. Springer.
 Douven, Igor. 2017. Abduction. In: The Stanford Encyclopedia of Philosophy. Meta-
 physics Research Lab, Stanford University.
@@ -160,7 +156,7 @@ Media.
 Dreyfus, Stuart. 1962. The Numerical Solution of Variational Problems. Journal of
 Mathematical Analysis and Applications, 5(1), 30–45.
 Drumm, Volker, and Weil, Wolfgang. 2001. Lineare Algebra und Analytische Geometrie.
-Lecture Notes, Universit¨at Karlsruhe (TH).
+Lecture Notes, Universität Karlsruhe (TH).
 Dudley, Richard M. 2002. Real Analysis and Probability. Cambridge University Press.
 ©2024 M. P. Deisenroth, A. A. Faisal, C. S. Ong. Published by Cambridge University Press (2020).
 Eaton, Morris L. 2007. Multivariate Statistics: A Vector Space Approach. Institute of
@@ -182,7 +178,7 @@ Learning Research, 9, 1871–1874.
 Gal, Yarin, van der Wilk, Mark, and Rasmussen, Carl E. 2014. Distributed Variational
 Inference in Sparse Gaussian Process Regression and Latent Variable Models. In:
 Advances in Neural Information Processing Systems.
-G¨artner, Thomas. 2008. Kernels for Structured Data. World Scientific.
+Gärtner, Thomas. 2008. Kernels for Structured Data. World Scientific.
 Gavish, Matan, and Donoho, David L. 2014. The Optimal Hard Threshold for Singular
 Values is 4
 √
@@ -204,13 +200,13 @@ diction, and Estimation. Journal of the American Statistical Association, 102(47
 359–378.
 Goh, Gabriel. 2017. Why Momentum Really Works. Distill.
 Gohberg, Israel, Goldberg, Seymour, and Krupnik, Nahum. 2012. Traces and Determi-
-nants of Linear Operators. Birkh¨auser.
+nants of Linear Operators. Birkhäuser.
 Golan, Jonathan S. 2007. The Linear Algebra a Beginning Graduate Student Ought to
 Know. Springer.
 Golub, Gene H., and Van Loan, Charles F. 2012. Matrix Computations. JHU Press.
 Goodfellow, Ian, Bengio, Yoshua, and Courville, Aaron. 2016. Deep Learning. MIT
 Press.
-Graepel, Thore, Candela, Joaquin Qui˜nonero-Candela, Borchert, Thomas, and Her-
+Graepel, Thore, Candela, Joaquin Quiñonero-Candela, Borchert, Thomas, and Her-
 brich, Ralf. 2010. Web-Scale Bayesian Click-through Rate Prediction for Sponsored
 Search Advertising in Microsoft’s Bing Search Engine. In: Proceedings of the Interna-
 tional Conference on Machine Learning.
@@ -240,17 +236,17 @@ In:
 Proceedings of the International Conference on Learning Representations.
 Hazan, Elad. 2015. Introduction to Online Convex Optimization. Foundations and
 Trends in Optimization, 2(3–4), 157–325.
-Hensman, James, Fusi, Nicol`o, and Lawrence, Neil D. 2013. Gaussian Processes for
+Hensman, James, Fusi, Nicolò, and Lawrence, Neil D. 2013. Gaussian Processes for
 Big Data. In: Proceedings of the Conference on Uncertainty in Artificial Intelligence.
 Herbrich, Ralf, Minka, Tom, and Graepel, Thore. 2007. TrueSkill(TM): A Bayesian
 Skill Rating System. In: Advances in Neural Information Processing Systems.
-Hiriart-Urruty, Jean-Baptiste, and Lemar´echal, Claude. 2001. Fundamentals of Convex
+Hiriart-Urruty, Jean-Baptiste, and Lemaréchal, Claude. 2001. Fundamentals of Convex
 Analysis. Springer.
 Hoffman, Matthew D., Blei, David M., and Bach, Francis. 2010. Online Learning for
 Latent Dirichlet Allocation. Advances in Neural Information Processing Systems.
 Hoffman, Matthew D., Blei, David M., Wang, Chong, and Paisley, John. 2013. Stochas-
 tic Variational Inference. Journal of Machine Learning Research, 14(1), 1303–1347.
-Hofmann, Thomas, Sch¨olkopf, Bernhard, and Smola, Alexander J. 2008. Kernel Meth-
+Hofmann, Thomas, Schölkopf, Bernhard, and Smola, Alexander J. 2008. Kernel Meth-
 ods in Machine Learning. Annals of Statistics, 36(3), 1171–1220.
 Hogben, Leslie. 2013. Handbook of Linear Algebra. Chapman and Hall/CRC.
 Horn, Roger A., and Johnson, Charles R. 2013. Matrix Analysis. Cambridge University
@@ -300,7 +296,7 @@ Estimation on Stochastic Processes and Smoothing by Splines. Annals of Mathemat-
 ical Statistics, 41(2), 495–502.
 Kingma, Diederik P., and Welling, Max. 2014. Auto-Encoding Variational Bayes. In:
 Proceedings of the International Conference on Learning Representations.
-Kittler, Josef, and F¨oglein, Janos. 1984. Contextual Classification of Multispectral Pixel
+Kittler, Josef, and Föglein, Janos. 1984. Contextual Classification of Multispectral Pixel
 Data. Image and Vision Computing, 2(1), 13–29.
 Kolda, Tamara G., and Bader, Brett W. 2009. Tensor Decompositions and Applications.
 SIAM Review, 51(3), 455–500.
@@ -318,11 +314,11 @@ Lehmann, Erich L., and Romano, Joseph P. 2005.
 Testing Statistical Hypotheses.
 Springer.
 Lehmann, Erich Leo, and Casella, George. 1998. Theory of Point Estimation. Springer.
-Liesen, J¨org, and Mehrmann, Volker. 2015. Linear Algebra. Springer.
+Liesen, Jörg, and Mehrmann, Volker. 2015. Linear Algebra. Springer.
 Lin, Hsuan-Tien, Lin, Chih-Jen, and Weng, Ruby C. 2007. A Note on Platt’s Probabilistic
 Outputs for Support Vector Machines. Machine Learning, 68, 267–276.
 Ljung, Lennart. 1999. System Identification: Theory for the User. Prentice Hall.
-Loosli, Ga¨elle, Canu, St´ephane, and Ong, Cheng Soon. 2016. Learning SVM in Kre˘ın
+Loosli, Gaëlle, Canu, Stéphane, and Ong, Cheng Soon. 2016. Learning SVM in Kre˘ın
 Spaces. IEEE Transactions of Pattern Analysis and Machine Intelligence, 38(6), 1204–
 1216.
 Luenberger, David G. 1969. Optimization by Vector Space Methods. Wiley.
@@ -343,7 +339,7 @@ McCullagh, Peter, and Nelder, John A. 1989. Generalized Linear Models. CRC Press
 McEliece, Robert J., MacKay, David J. C., and Cheng, Jung-Fu. 1998. Turbo Decoding
 as an Instance of Pearl’s “Belief Propagation” Algorithm. IEEE Journal on Selected
 Areas in Communications, 16(2), 140–152.
-Mika, Sebastian, R¨atsch, Gunnar, Weston, Jason, Sch¨olkopf, Bernhard, and M¨uller,
+Mika, Sebastian, Rätsch, Gunnar, Weston, Jason, Schölkopf, Bernhard, and Müller,
 Klaus-Robert. 1999. Fisher Discriminant Analysis with Kernels. Pages 41–48 of:
 Proceedings of the Workshop on Neural Networks for Signal Processing.
 Minka, Thomas P. 2001a. A Family of Algorithms for Approximate Bayesian Inference.
@@ -359,7 +355,7 @@ Moonen, Marc, and De Moor, Bart. 1995. SVD and Signal Processing, III: Algorithm
 Architectures and Applications. Elsevier.
 Moustaki, Irini, Knott, Martin, and Bartholomew, David J. 2015. Latent-Variable Mod-
 eling. American Cancer Society. Pages 1–10.
-M¨uller, Andreas C., and Guido, Sarah. 2016. Introduction to Machine Learning with
+Müller, Andreas C., and Guido, Sarah. 2016. Introduction to Machine Learning with
 Python: A Guide for Data Scientists. O’Reilly Publishing.
 Murphy, Kevin P. 2012. Machine Learning: A Probabilistic Perspective. MIT Press.
 Neal, Radford M. 1996. Bayesian Learning for Neural Networks. Ph.D. thesis, Depart-
@@ -376,7 +372,7 @@ Nowozin, Sebastian, Gehler, Peter V., Jancsary, Jeremy, and Lampert, Christoph H
 (eds). 2014. Advanced Structured Prediction. MIT Press.
 O’Hagan, Anthony. 1991. Bayes-Hermite Quadrature. Journal of Statistical Planning
 and Inference, 29, 245–260.
-Ong, Cheng Soon, Mary, Xavier, Canu, St´ephane, and Smola, Alexander J. 2004. Learn-
+Ong, Cheng Soon, Mary, Xavier, Canu, Stéphane, and Smola, Alexander J. 2004. Learn-
 ing with Non-Positive Kernels. In: Proceedings of the International Conference on
 Machine Learning.
 Ormoneit, Dirk, Sidenbladh, Hedvig, Black, Michael J., and Hastie, Trevor. 2001.
@@ -400,7 +396,7 @@ Variation in Homogeneous Material. Philosophical Transactions of the Royal Socie
 A: Mathematical, Physical and Engineering Sciences, 186, 343–414.
 Pearson, Karl. 1901. On Lines and Planes of Closest Fit to Systems of Points in Space.
 Philosophical Magazine, 2(11), 559–572.
-Peters, Jonas, Janzing, Dominik, and Sch¨olkopf, Bernhard. 2017. Elements of Causal
+Peters, Jonas, Janzing, Dominik, and Schölkopf, Bernhard. 2017. Elements of Causal
 Inference: Foundations and Learning Algorithms. MIT Press.
 Petersen, Kaare B., and Pedersen, Michael S. 2012. The Matrix Cookbook. Tech. rept.
 Technical University of Denmark.
@@ -454,26 +450,26 @@ Soluzione Algebraica delle Equazioni Generali di Grado Superiore al Quarto. Stam
 ria di S. Tommaso d’Aquino.
 Rumelhart, David E., Hinton, Geoffrey E., and Williams, Ronald J. 1986. Learning
 Representations by Back-Propagating Errors. Nature, 323(6088), 533–536.
-Sæmundsson, Steind´or, Hofmann, Katja, and Deisenroth, Marc P. 2018. Meta Rein-
+Sæmundsson, Steindór, Hofmann, Katja, and Deisenroth, Marc P. 2018. Meta Rein-
 forcement Learning with Latent Variable Gaussian Processes. In: Proceedings of the
 Conference on Uncertainty in Artificial Intelligence.
 Saitoh, Saburou. 1988. Theory of Reproducing Kernels and its Applications. Longman
 Scientific and Technical.
-S¨arkk¨a, Simo. 2013. Bayesian Filtering and Smoothing. Cambridge University Press.
-Sch¨olkopf, Bernhard, and Smola, Alexander J. 2002. Learning with Kernels – Support
+Särkkä, Simo. 2013. Bayesian Filtering and Smoothing. Cambridge University Press.
+Schölkopf, Bernhard, and Smola, Alexander J. 2002. Learning with Kernels – Support
 Vector Machines, Regularization, Optimization, and Beyond. MIT Press.
-Sch¨olkopf, Bernhard, Smola, Alexander J., and M¨uller, Klaus-Robert. 1997.
+Schölkopf, Bernhard, Smola, Alexander J., and Müller, Klaus-Robert. 1997.
 Kernel
 Principal Component Analysis. In: Proceedings of the International Conference on
 Artificial Neural Networks.
-Sch¨olkopf, Bernhard, Smola, Alexander J., and M¨uller, Klaus-Robert. 1998. Nonlinear
+Schölkopf, Bernhard, Smola, Alexander J., and Müller, Klaus-Robert. 1998. Nonlinear
 Component Analysis as a Kernel Eigenvalue Problem. Neural Computation, 10(5),
 1299–1319.
-Sch¨olkopf, Bernhard, Herbrich, Ralf, and Smola, Alexander J. 2001. A Generalized
+Schölkopf, Bernhard, Herbrich, Ralf, and Smola, Alexander J. 2001. A Generalized
 Representer Theorem. In: Proceedings of the International Conference on Computa-
 tional Learning Theory.
 Schwartz, Laurent. 1964. Sous Espaces Hilbertiens d’Espaces Vectoriels Topologiques
-et Noyaux Associ´es. Journal d’Analyse Math´ematique, 13, 115–256.
+et Noyaux Associés. Journal d’Analyse Mathématique, 13, 115–256.
 Schwarz, Gideon E. 1978. Estimating the Dimension of a Model. Annals of Statistics,
 6(2), 461–464.
 Shahriari, Bobak, Swersky, Kevin, Wang, Ziyu, Adams, Ryan P., and De Freitas, Nando.
@@ -511,7 +507,7 @@ In: Advances in Neural Information
 Processing Systems.
 Spearman, Charles. 1904. “General Intelligence,” Objectively Determined and Mea-
 sured. American Journal of Psychology, 15(2), 201–292.
-Sriperumbudur, Bharath K., Gretton, Arthur, Fukumizu, Kenji, Sch¨olkopf, Bernhard,
+Sriperumbudur, Bharath K., Gretton, Arthur, Fukumizu, Kenji, Schölkopf, Bernhard,
 and Lanckriet, Gert R. G. 2010. Hilbert Space Embeddings and Metrics on Proba-
 bility Measures. Journal of Machine Learning Research, 11, 1517–1561.
 Steinwart, Ingo. 2007. How to Compare Different Loss Functions and Their Risks.
@@ -558,7 +554,7 @@ Vapnik, Vladimir N. 2000. The Nature of Statistical Learning Theory. Springer.
 Vishwanathan, S. V. N., Schraudolph, Nicol N., Kondor, Risi, and Borgwardt,
 Karsten M. 2010. Graph Kernels. Journal of Machine Learning Research, 11, 1201–
 1242.
-von Luxburg, Ulrike, and Sch¨olkopf, Bernhard. 2011.
+von Luxburg, Ulrike, and Schölkopf, Bernhard. 2011.
 Statistical Learning Theory:
 Models, Concepts, and Results.
 Pages 651–706 of: D. M. Gabbay, S. Hartmann,
@@ -573,7 +569,7 @@ Whittle, Peter. 2000. Probability via Expectation. Springer.
 Wickham, Hadley. 2014. Tidy Data. Journal of Statistical Software, 59, 1–23.
 Williams, Christopher K. I. 1997. Computing with Infinite Networks. In: Advances in
 Neural Information Processing Systems.
-Yu, Yaoliang, Cheng, Hao, Schuurmans, Dale, and Szepesv´ari, Csaba. 2013. Charac-
+Yu, Yaoliang, Cheng, Hao, Schuurmans, Dale, and Szepesvári, Csaba. 2013. Charac-
 terizing the Representer Theorem. In: Proceedings of the International Conference on
 Machine Learning.
 Zadrozny, Bianca, and Elkan, Charles. 2001. Obtaining Calibrated Probability Esti-
