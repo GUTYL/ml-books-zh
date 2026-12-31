@@ -12,6 +12,7 @@
   - `机器学习的数学.docx`
   - `机器学习的数学.html`（带浮动目录与 MathML 公式）
   - `机器学习的数学.md`（配合 `images/` 目录可直接阅读）
+  - `mml-book.pdf`（英文原版 PDF）
   - `glossary.json`（术语对照表）、`references.md`（参考文献）
 
 ## 2. 《理解深度学习》（*Understanding Deep Learning*）
@@ -24,4 +25,5 @@
   - `理解深度学习.docx`
   - `理解深度学习.html`（带浮动目录与 MathML 公式）
   - `理解深度学习.md`（配合 `images/` 目录可直接阅读）
+  - `UnderstandingDeepLearning_02_09_26_C.pdf`（英文原版 PDF）
   - `glossary.json`（术语对照表）、`references.md`（参考文献）
