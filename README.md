@@ -5,7 +5,7 @@
 ## 1. 《机器学习的数学》（*Mathematics for Machine Learning*）
 
 - **原作者**：Marc Peter Deisenroth, A. Aldo Faisal, Cheng Soon Ong
-- **目录**：[`mathematics-for-machine-learning/`](./mathematics-for-machine-learning/)
+- **目录**：[`books/mathematics-for-machine-learning/`](./books/mathematics-for-machine-learning/)
 - **包含格式**：
   - `机器学习的数学.pdf`
   - `机器学习的数学.epub`
@@ -17,7 +17,7 @@
 ## 2. 《理解深度学习》（*Understanding Deep Learning*）
 
 - **原作者**：Simon J. D. Prince
-- **目录**：[`understanding-deep-learning/`](./understanding-deep-learning/)
+- **目录**：[`books/understanding-deep-learning/`](./books/understanding-deep-learning/)
 - **包含格式**：
   - `理解深度学习.pdf`
   - `理解深度学习.epub`
